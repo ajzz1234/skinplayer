@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Skin Player</string>
+    <string name="widget_desc">The skin you applied in Skin Player, tappable and resizable.</string>
+</resources>
